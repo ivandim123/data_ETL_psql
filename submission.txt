@@ -1,0 +1,33 @@
+Cara Menjalankan Proyek
+
+Pastikan Anda sudah menginstal semua dependensi yang dibutuhkan dengan menjalankan perintah berikut di terminal:
+
+pip install -r requirements.txt
+
+1. Cara Menjalankan Script ETL Pipeline
+
+Untuk menjalankan keseluruhan proses ETL (Extract, Transform, Load), gunakan perintah berikut di terminal dari direktori utama proyek:
+
+python main.py
+
+Skrip ini akan melakukan scraping data, membersihkannya, lalu menyimpannya ke dalam products.csv, Google Sheets, dan database PostgreSQL (lokal saya, mungkin perlu modifikasi jika pakai laptop reviewer).
+
+2. Cara Menjalankan Unit Test
+
+Untuk menjalankan semua pengujian unit yang ada di dalam folder tests/, gunakan perintah berikut:
+
+pytest
+
+3. Cara Menjalankan Test Coverage
+
+Untuk menjalankan pengujian unit sekaligus melihat laporan cakupan pengujian (test coverage) untuk kode di dalam folder utils/, gunakan perintah berikut:
+
+pytest --cov=utils
+
+4. URL Google Sheets
+
+Data hasil ETL juga disimpan di Google Sheets yang dapat diakses melalui URL berikut:
+
+https://docs.google.com/spreadsheets/d/1DueB6zqzC-H1jFeaZ7PPnGaPb1dDztQwaEhV6q5sXSc/edit?usp=sharing
+
+(Hak akses sudah diatur agar siapa pun dengan tautan ini dapat melihatnya).
